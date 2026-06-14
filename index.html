@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgroÁgua Paraná</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button id="a11y-btn" aria-label="Acessibilidade" aria-expanded="false">Acessibilidade</button>
+
+  <div id="a11y-panel" role="dialog" aria-label="Opções de acessibilidade">
+    <h3>Acessibilidade</h3>
+    <div class="opcao">
+      <span>Alto contraste</span>
+      <label class="interruptor">
+        <input type="checkbox" id="contraste" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+    <div class="opcao">
+      <span>Texto grande</span>
+      <label class="interruptor">
+        <input type="checkbox" id="grande" />
+        <span class="trilha"></span>
+      </label>
+    </div>
+  </div>
+
+  <header>
+    <h1>AgroÁgua Paraná</h1>
+    <p>Uso consciente da água no campo paranaense.</p>
+  </header>
+
+  <main>
+
+    <section>
+      <h2>O problema</h2>
+      <p>A agricultura é responsável por cerca de 70% do consumo de água doce no mundo. No Paraná, o uso intensivo de irrigação, aliado às mudanças climáticas, já pressiona rios, aquíferos e nascentes em diversas regiões do estado.</p>
+      <p>Usar bem a água não é apenas uma questão ambiental — é uma condição para que a produção rural continue existindo nas próximas décadas.</p>
+    </section>
+
+    <section>
+      <h2>Boas práticas</h2>
+      <ul>
+        <li><strong>Irrigação por gotejamento:</strong> leva água diretamente à raiz, reduzindo perdas em até 50%.</li>
+        <li><strong>Monitoramento do solo:</strong> sensores indicam o momento certo de irrigar, evitando excesso.</li>
+        <li><strong>Cobertura do solo:</strong> palha e plantas de cobertura reduzem a evaporação e retêm umidade.</li>
+        <li><strong>Captação de chuva:</strong> cisternas e bacias acumulam água para os períodos secos.</li>
+        <li><strong>Rotação de culturas:</strong> melhora a estrutura do solo e aumenta sua capacidade de reter água.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Números do Paraná</h2>
+      <ul>
+        <li>O Paraná possui mais de <strong>16 mil nascentes</strong> cadastradas.</li>
+        <li>A agricultura familiar responde por <strong>75% dos empreendimentos rurais</strong> do estado.</li>
+        <li>Sistemas eficientes podem reduzir o consumo de água em até <strong>40%</strong>.</li>
+        <li>O aquífero Guarani abastece milhões de pessoas e depende de recarga natural.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Perguntas frequentes</h2>
+      <div id="accordion">
+        <details>
+          <summary>Pequenos produtores também precisam se preocupar?</summary>
+          <p>Sim. O impacto coletivo de muitas pequenas propriedades é grande. Além disso, produtores que usam água com eficiência gastam menos e produzem com mais estabilidade ao longo do ano.</p>
+        </details>
+        <details>
+          <summary>Como saber se estou irrigando de forma eficiente?</summary>
+          <p>O solo não precisa estar encharcado, apenas úmido na profundidade das raízes. Sensores de umidade simples e baratos já estão disponíveis para pequenas propriedades.</p>
+        </details>
+        <details>
+          <summary>Existe apoio do governo para adotar essas práticas?</summary>
+          <p>Sim. O PRONAF Eco e o Plano ABC oferecem crédito rural com condições especiais para produtores que adotam práticas sustentáveis de uso da água e do solo.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>AgroÁgua Paraná — Dados: IBGE, EMBRAPA, IPARDES e ANA.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
